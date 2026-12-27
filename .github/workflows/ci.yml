@@ -40,4 +40,4 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: LiveSplit_Build
-          path: .\artifacts\build\release\LiveSplit.exe
+          path: .\artifacts\build\release

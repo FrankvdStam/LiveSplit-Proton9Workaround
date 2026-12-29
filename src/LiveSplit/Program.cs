@@ -16,6 +16,13 @@ internal static class Program
     {
         try
         {
+            {
+                var wpfWindow = new System.Windows.Window();
+                wpfWindow.Show();
+                wpfWindow.Hide();
+                wpfWindow.Close();
+            }
+
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Environment.CurrentDirectory = Path.GetDirectoryName(Application.ExecutablePath);
